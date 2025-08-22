@@ -125,66 +125,229 @@ ex-->c8.html-->
 <u>hello</u>
 </html>
 
-Enter tag
-Image tag
-Audio tag
-video tag
-List tag
-Table tag
-Form tag
---------------------------------------------------------------------
-  Link files to html
-2.CSS
-  Introduction
-  Types of css
-  Box object model
-
-CSS
-Introduction: CSS stands for Cascading style sheet(.css)
-which is used to describe the presentation of html document.
-CSS is used to make web pages more stylish and attractive
-Types of CSS
--->CSS can be added into html to make web pages attractive in 3 ways
-inline CSS
-internal CSS
-external CSS
-
---> Inline CSS
-It can be implemented using style attribute to a tag
-
-              <tagname style="property:value">
- 
-              </tagname>
-
--->Internal CSS
-It can be implemented using style tag
-style tag must be defined only in head section
-Syntax:
-           <head>
-           <style>
-               tagname{property:value}
-           </style>
-           </head>
-
--->External CSS
-This is implemented using external CSS file(link tag within a head section)
-
-
--->CSS selectors
-CSS selectors are used to find(or select)the html elements you want to style
---> element selector
---> class selector
--->id selector
+f. big tag
+Purpose--> to display text as big size--><big></big>
+g. small tag
+   Purpose-->
+h. strike tag
+ Purpose-->to  get strike on a test--><strike></strike>
+i. delete tag
+    Purpose-->to delete the test--><del></del>
+j. mark tag
+   Purpose-->to mark a text or highlight the test in yellow color--><mark></mark>
+k. super script tag
+ Purpose-->something represent as, whenever you want to write power--><sup></sup>
+l. sub script tag
+Purpose-->display sub script to another text--><sub></sub>
+m. insert tag
+Purpose-->to insert a text in the middle of website, highlight which is inserted--><ins></ins>
+n. horizontal ruler
+Purpose-->to get the horizontal line in a text--><hr></hr>
+o. marque tag
+Purpose-->to scroll the text or next movement--><marquee></marquee>
+p. angular tag
+Purpose-->to create a hyper link--><a></a>
+q. image tag
+Purpose-->to display image on browser--><img></img>
+note: End tag for image tag
+r. audio tag
+Purpose-->to play audio files in a browser--><audio
+s. video tag
+Purpose-->to play video files in a browser--><video
 ---
+t. list tag
+Purpose-->to list the collection of items--><li></li>
+note:  there are 3 types
+a. unordered list
+Purpose-->to display the items without any order--><ul></ul>
+b. ordered list
+Purpose-->to display the items in ordered way--><ol><ol>
+c. definition or descriptive list
+Purpose-->to describe a specific terminal
+<dl>
+    --------------------<dt>----> Side heading
+       ---------------------<dd>-----> Content
+---
+
+Attributes: it defines the property of the tag
+to make the tag in much powerful way
+Attributes must have 
+a) Name
+b) value
+
+u. Table tag
+Purpose: to display the content in the table
+
+Denoted: <table>
+                           ----------------<caption> -----------> To keep a Name for table.
+                           ----------------<tr> ----------------> Table row
+                           ----------------<th> ----------------> Table heading
+                           ----------------<td> ----------------> Table data
+                    </table>
+
+v. Form tag
+purpose: To create form 
+denoted: <form> </form>
+Note:form is a collection of data from user
+=>To create a form , we need to understand the diff form elements
+the different form elements are:
+1. input
+2. select
+3. text area
+=>1.INPUT:
+this is a form element which is used to provide a input
+the different inputs are:
+.text
+.radio
+.button
+.check box
+
+=>2.SELECT:
+this is a form element which is used to create a top down menu
+Branch:
+                  <select>
+                      <option> BT </option>
+                      <option> CSE </option>
+                      <option> EEE </option>
+                      <option> ECE </option>
+                  </select>
+=>3.TEXT AREA:
+this is a form element which is used for larger input
+
+==> Form Atributes Methods:
+1. Action
+2. Methods
+two  Types
+-> Get
+-> Post
+   
+
+Enter tag
+
+--------------------------------------------------------------------
+WORK=>
+div tag
+header tag  ==> purpose + eg
+footer tag
+
+Any three 3 new tags
+File paths(VS CODE)
+
+div tag: The <div> tag in HTML is a container element used to group and organize content on a webpage
+
+<header> tag defines the top section of a page or section, usually containing titles or navigation.
+
+footer tag: The <footer> tag in HTML is used to define the footer section of a document or a section.
+(purpose eg)
+<footer> tag defines the bottom section, typically with copyright, contact info, or links.
+
+
+==>Header Tag:
+Purpose: It is used for the main headings and the menu.
+It is used to define the top part of the webpage.
+The header usually contains the title, logo, and navigation links.
+denote-->  <header></header>
+
+==> Navigation Tag:
+Purpose: It is used to define a block of navigation elements.
+It helps organize and structure the navigational content of a web page.
+denote--> <nav></nav>
+
+ 
+
+
+==> Link Files To HTML:
+-> The way diff categorie files linked to html are:
+.specific to exception
+.specific to body section
+->Specific to head section:-
+1. CSS file to html (.css/* to save */)
+
+to create icon (eg:klerp)
+ linking/Adding website icon 
+
+
+
+
+Link files to html
+<=/Linking Java Files to HTML (.js)=/>
+
+specific to body section:
+Anchor tag(download)
+Anchor tag(send email)
+
+Image/Audio/Vedio
+
+<head>
+              </head>
+             <body>
+                 <img src="C:\Users\Durga Prasad\OneDrive\Documents\Pictures\Screenshots\ABC.png"/>
+             </body>
+
+
+==> Link Files To HTML:
+-> The way diff categorie files linked to html are:
+.specific to exception
+.specific to body section
+->Specific to head section:-
+1. CSS file to html (.css/* to save */)
+
+to create icon (eg:klerp)
+ linking/Adding website icon 
+
+
+
+
+2.CSS(.CSS)
+Introduction:
+CSS standards for cascading style sheet(.CSS)
+which is used to describe the presentation of html document
+CSS is used to make webpages more stylish and attractive
+Types of CSS:
+1.CSS can be added into html to make webpages attractive in 3 ways:
+=>inline CSS
+=>internal CSS
+=>external CSS
+
+=>inline CSS:
+In this css can be implemented by using style attribute to a tag
+Syntax: 
+              <tagname style="property:value">
+          
+              </tagname>
+
+=>internal CSS:
+this is implemented using style tag
+style tag must be define in only head section
+Syntax:
+           <head>
+           <style>
+               tagname{property:value}
+           </style>
+           </head>
+
+=>external CSS:
+This is implemented using external css file (link tag within a head section)
+
+CSS selectors:
+CSS selectors are used to find (or select) the html elements you want to style
+There are 3 types:
+1. element selector
+2.Class selector
+3.ID selector
+
 1.Element selector
+-------------
 h1{
-color: red
+color:red
 }
 
 h1 is element selector
-2. Class selector
-2.class selector
----
+
+2.Class selector:
+
+-- if you want particular element to be displayed not other elements then go with class selectors..
+
 if ex:
 <h2>red</h2>
 <h2>green </h2>
@@ -192,48 +355,46 @@ if ex:
 -if we apply the style then it changes to that particular color
 
 h2{
-color: red
-}
-- if you want particular element to be displayed not other elements then go with class selectors..
-
-ex:2
----
-<h2 class="red-text">Heading 2</h2>
-<p class="red-text">paragraph </p>
-
-apply style
----
-
-.red-text{
-color: red;
+color:red
 }
 
---> Id selector
---It is similar to class selector but id's are unique
+3.ID selector
+
+It is similar to class selector but ID's are unique
 
 <h2 id="main">heading 2</h2>
 <h2>heading 2 </h2>
 
 style
----
+-------
 #main{
-color: red
+color:red
 }
 
-3. Java script
-  Introduction
-  Variables
-  Data types
-  Operators
-  Control structures
-  Functions
-  JS objects
-  Browser object
-  document obj mode
-  form validations
-  JS ES6
 
-Java script:(Dynamic web applicaions we create)   .js=>extention
+==>Box object model:
+
+purpose: This in css defines the structure of the element on a web browser.
+ It contains of four main components:
+ > Content
+ > Padding
+ > Border
+ > Margin
+=>Content:
+.. It referrers to the actual content of an element.
+=>Padding:
+. the space b/w content and border.
+=>Border:
+A border is the one that surrounds padding and content.
+=>Margin:
+The outermost space around the element separating other elements.
+
+
+
+
+
+
+3.Java script:(Dynamic web applicaions we create)   .js=>extention
 =>Introduction
 =>variables
 =>Data types
@@ -270,7 +431,7 @@ The JS code can be placed in several ways:
 .. Header (recommended)
 .. Body section
 .. Both the Header and  Body sections
-.. External file
+.. External JS file
 
 --. JavaScript Attributes:
 The mandatory attributes of JS are:
@@ -299,7 +460,8 @@ JS Example
 </body>
 </html>
 
-multi comment line /*....
+
+JS multi comment line /*....
 
 */
 
@@ -307,8 +469,8 @@ multi comment line /*....
 *> Identifier
 
 ==>Variable:
-A variable is an entity in a program that holds a single value, and it can be referred to by its name(Identifier).
-Its value can be changed at any point of time during the execution.
+.. A variable is an entity in a program that holds a single value, and it can be referred to by its name(Identifier).
+.. Its value can be changed at any point of time during the execution.
 
 keyword: let (var-> outdated)
 
@@ -338,9 +500,11 @@ Declaration of Variables:
                              syntax: let variable_name=value;
                              Ex:
                                      let a=5;
-variables are classified into two types:
-... Local
-... Global
+
+Types of variables:-
+variables are classified into two types. They are:
+... Local variable
+... Global variable
 
 
 
@@ -363,6 +527,7 @@ It can be used in three ways
 .. using CDN (easy and recommended one)
 .. you can install and download the file.
 .. install via package manager (npm)
+
 
 5.React
 Introduction
