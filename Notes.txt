@@ -138,6 +138,88 @@ Form tag
   Introduction
   Types of css
   Box object model
+
+CSS
+Introduction: CSS stands for Cascading style sheet(.css)
+which is used to describe the presentation of html document.
+CSS is used to make web pages more stylish and attractive
+Types of CSS
+-->CSS can be added into html to make web pages attractive in 3 ways
+inline CSS
+internal CSS
+external CSS
+
+--> Inline CSS
+It can be implemented using style attribute to a tag
+
+              <tagname style="property:value">
+ 
+              </tagname>
+
+-->Internal CSS
+It can be implemented using style tag
+style tag must be defined only in head section
+Syntax:
+           <head>
+           <style>
+               tagname{property:value}
+           </style>
+           </head>
+
+-->External CSS
+This is implemented using external CSS file(link tag within a head section)
+
+
+-->CSS selectors
+CSS selectors are used to find(or select)the html elements you want to style
+--> element selector
+--> class selector
+-->id selector
+---
+1.Element selector
+h1{
+color: red
+}
+
+h1 is element selector
+2. Class selector
+2.class selector
+---
+if ex:
+<h2>red</h2>
+<h2>green </h2>
+
+-if we apply the style then it changes to that particular color
+
+h2{
+color: red
+}
+- if you want particular element to be displayed not other elements then go with class selectors..
+
+ex:2
+---
+<h2 class="red-text">Heading 2</h2>
+<p class="red-text">paragraph </p>
+
+apply style
+---
+
+.red-text{
+color: red;
+}
+
+--> Id selector
+--It is similar to class selector but id's are unique
+
+<h2 id="main">heading 2</h2>
+<h2>heading 2 </h2>
+
+style
+---
+#main{
+color: red
+}
+
 3. Java script
   Introduction
   Variables
@@ -150,9 +232,138 @@ Form tag
   document obj mode
   form validations
   JS ES6
+
+Java script:(Dynamic web applicaions we create)   .js=>extention
+=>Introduction
+=>variables
+=>Data types
+=>operator
+=>control structure
+=>functions
+=>JS objects
+=>browser objects
+=>document objects
+=>form validations
+=>JavaScript ES6
+
+
+==> Introduction:
+>> It is used to create dynamic web applications.
+>> JavaScript is also called an object-oriented scripting language.
+   -> Because it lets us create and use objects.
+   -> And also follow OOPs concepts. Like grouping data(Encapsulation), reusing code(inheritance), and changing behavior(Polymorphism).
+
+>> It is a platform-independent.
+>> The extension of JavaScript is (.JS).
+
+ -->Applications of JS:
+Dynamic drop-down menu.
+displaying Date & Time & Clock. 
+-->JS syntax:
+  <script>
+              JS statements
+      </script>     
+
+
+--> JavaScript placement:
+The JS code can be placed in several ways:
+.. Header (recommended)
+.. Body section
+.. Both the Header and  Body sections
+.. External file
+
+--. JavaScript Attributes:
+The mandatory attributes of JS are:
+.. Language
+.. Type
+
+..>Language:
+It specifies what type of language will be used
+..>Type:
+This attribute specifies if a standard value is either text or JS.
+
+**Note:
+   Those attributes (language, type) were considered mandatory in older HTML versions to tell the browser what language/script you were using. But in modern HTML5, they are not required. If you don’t write them, your JavaScript will still work fine in all modern browsers.
+
+
+JS Example 
+
+<html>
+<head>
+<title> HTML Program </title>
+</head>
+<body>
+<script>
+ document.write("Hello, this is JavaScript!");
+</script>
+</body>
+</html>
+
+multi comment line /*....
+
+*/
+
+*> Variable
+*> Identifier
+
+==>Variable:
+A variable is an entity in a program that holds a single value, and it can be referred to by its name(Identifier).
+Its value can be changed at any point of time during the execution.
+
+keyword: let (var-> outdated)
+
+==>Identifier:
+.. It refers to name a variable, array and function.
+.. Identifier rules are the one which we need to follow to name, variable, array and function.
+.. Identifier is the name(library), variable is the container, value(books) is what inside the container.
+   eg: let name = "sathvika"
+
+*-> Identifier Rules:
+
+  - The variables are must should be only (A-Z) or (a-z) or digits(0-9)  _ or $
+                        - It should not start with digit
+                        - Keywords MUST not be a identifier name 
+                        - No spaces are allowed
+                          Note: a & A will be treated differently
+                        - but not start with digits
+
+Declaration of Variables:
+                   ----------------------
+                               syntax: let variable_name;
+                               Ex: 
+                                     let a;
+
+                Initialization of Variables:
+                    ---------------------------
+                             syntax: let variable_name=value;
+                             Ex:
+                                     let a=5;
+variables are classified into two types:
+... Local
+... Global
+
+
+
 4.Boot stapp
   Introduction
   How to use boot stapp
+
+<==>Boot_Strap (open source platform)
+
+Pur: .. it is a popular open source front_End_Framwork that helps developers to create responsive web applications.
+     .. It provides a collection of predefined html,css,js components.
+     .. It was introduced in the year 2011 by twitter company.
+Feautues of Boot_Strap:
+ 1. Open_Source
+  it is light way and fast, easy to integration
+ reinstall components
+
+>how to use boot_stap:
+It can be used in three ways
+.. using CDN (easy and recommended one)
+.. you can install and download the file.
+.. install via package manager (npm)
+
 5.React
 Introduction
 JSX(java script excel method)
